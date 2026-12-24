@@ -1,2 +1,2 @@
 # AI Bridge V0.1
-Android 12+ mikrofon diaqnostikası. Avtomobil dayanmış vəziyyətdə test edin. İnternet və OpenAI bağlantısı yoxdur. APK GitHub Actions vasitəsilə hazırlanır.
+Android 12+ Bluetooth microphone diagnostic. No network access. Park the vehicle before testing. Grant microphone and nearby-device permissions, select vehicle HFP/SCO, record for six seconds and inspect actual AudioRecord route. Bluetooth routing alone does not prove which physical microphone is used; listen to the recording. Android Auto compatibility is not guaranteed. The app is not a ChatGPT client yet. GitHub Actions builds the debug APK.
